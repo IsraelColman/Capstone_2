@@ -1,4 +1,6 @@
 # Capstone_2 
+# 10 minute presentation video link:
+https://www.dropbox.com/scl/fo/7bt8maqzmw2sw9fo0ej2l/ANfo7as1Ci5KQUx8UnDqRms?rlkey=nnxpncn2gueqk9ysmefjn5t79&st=1wl9y33b&dl=0
 ## Israel Colman
 ### Analyzing sales data for territories Colorado and Massachusetts
 
