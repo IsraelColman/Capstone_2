@@ -1,8 +1,21 @@
 # Capstone_2 
-## Analyzing sales data for territories Colorado and Massachusetts
+## Israel Colman
+### Analyzing sales data for territories Colorado and Massachusetts
+
+# Project Overview
 ### Scenario: EmporiUm marketing team is looking for what products/stores need to be focused on for marketing.
 
-### Steps I took
+### This project analyzes retail sales, store performance, and top performing product categories.
+
+## Questions Answered
+* Who are the territory managers?
+* What is monthly total revenue in each sales territory?
+* How would you rank sales performance by store?
+* Who are the top customers in each sales territory?
+* What is the number of transactions by category?
+* What is the total sales revenue per month by category?
+
+## Steps I took
 
 * I imported numpy, pandas, and matplotlib into a jupyter notebook in order to perform my analysis on this project.
 
@@ -15,3 +28,8 @@
 * After the analysis was performed I came up with recommendations for the marketing team.
 
 * I included these graphs and recommendations into a powerpoint to present the findings I found.
+
+## Key findings:
+* Technology and Accessories needs to be top priority for marketing team
+* Denver store and New Bedford store need increased marketing
+* Upselling needs to begin on product category Stationary and Supplies.
